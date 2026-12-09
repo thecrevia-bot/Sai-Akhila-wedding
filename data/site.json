@@ -1,0 +1,48 @@
+{
+  "couple": {
+    "groom": "Sai Krishna",
+    "bride": "Akhila",
+    "message": "With immense joy and the blessings of our elders, we invite you to celebrate the wedding of Sai Krishna and Akhila."
+  },
+  "invitation": {
+    "hosts": "Gogu Durga & Shankar Yadav",
+    "hostLine": "Gogu Durga & Shankar Yadav cordially invite you and your family to bless the wedding celebrations of their son"
+  },
+  "families": {
+    "groom": "Son of Gogu Durga & Shankar Yadav",
+    "bride": "Daughter of Saadam Ramu & Laxmi Yadav"
+  },
+  "wedding": {
+    "displayDate": "12 February 2027",
+    "isoDate": "2027-02-12T11:06:00+05:30"
+  },
+  "events": [
+    {
+      "number": "01",
+      "eyebrow": "THE WEDDING CEREMONY",
+      "title": "Wedding Ceremony",
+      "date": "12 February 2027",
+      "time": "11:06 AM",
+      "venue": "Meghana Convention, Keesara",
+      "address": "Keesara, Telangana, India",
+      "mapsUrl": "https://maps.app.goo.gl/ozEXyXWU2YAZyPzAA?g_st=ic"
+    },
+    {
+      "number": "02",
+      "eyebrow": "AN EVENING OF CELEBRATION",
+      "title": "Wedding Reception",
+      "date": "14 February 2027",
+      "time": "7:00 PM onwards",
+      "venue": "Akshaya Convention, Boduppal",
+      "address": "Boduppal, Hyderabad, Telangana, India",
+      "mapsUrl": "https://maps.app.goo.gl/CZqTMVzQvvzWKh6K6?g_st=ic"
+    }
+  ],
+  "music": {
+    "src": "/music.mp3"
+  },
+  "rsvp": {
+    "whatsappNumber": "919959709192",
+    "message": "Hello! I would like to confirm my presence for Sai Krishna and Akhila's wedding on 12 February 2027 and reception on 14 February 2027."
+  }
+}
