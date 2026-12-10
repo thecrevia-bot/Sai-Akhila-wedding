@@ -35,6 +35,18 @@ export default function Home() {
     return () => { player.pause(); };
   }, []);
 
+ const openInvitation = async () => {
+  setOpened(true);
+
+  if (audio) {
+    try {
+      await audio.play();
+      setPlaying(true);
+    } catch {
+      setPlaying(false);
+    }
+  }
+};
   const toggleMusic = async () => {
     if (!audio) return;
     if (playing) { audio.pause(); setPlaying(false); }
@@ -72,7 +84,7 @@ export default function Home() {
 
           <motion.button
             className="open-invitation"
-            onClick={() => setOpened(true)}
+            onClick={openInvitation}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
