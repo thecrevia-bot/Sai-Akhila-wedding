@@ -45,8 +45,44 @@ export default function Home() {
   };
 
   return (
-    <main>
-      <nav className="nav">
+    <>
+      {!opened && (
+        <motion.div
+          className="opening-screen"
+          initial={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+        >
+          <motion.div
+            className="envelope"
+            initial={{ scale: 0.9, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            transition={{ duration: 1 }}
+          >
+            <div className="envelope-monogram">S & A</div>
+            <div className="wax-seal">S ♥ A</div>
+          </motion.div>
+
+          <p className="opening-caption">
+            Together with our families
+          </p>
+
+          <h2 className="opening-title">
+            Wedding Invitation
+          </h2>
+
+          <motion.button
+            className="open-invitation"
+            onClick={() => setOpened(true)}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            Tap to Open the Invitation
+          </motion.button>
+        </motion.div>
+      )}
+
+      <main style={{ display: opened ? "block" : "none" }}>
+        <nav className="nav">
         <a href="#home" className="brand">S <span>&</span> A</a>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu"><Menu /></button>
         <div className={`navlinks ${menuOpen ? "show" : ""}`}>
@@ -143,5 +179,6 @@ export default function Home() {
         <small>{site.wedding.displayDate}</small>
       </footer>
     </main>
+    </>
   );
 }
