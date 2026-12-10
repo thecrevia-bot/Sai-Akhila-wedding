@@ -23,6 +23,7 @@ function Countdown() {
 }
 
 export default function Home() {
+  const [opened, setOpened] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [audio, setAudio] = useState<HTMLAudioElement | null>(null);
@@ -64,7 +65,7 @@ export default function Home() {
           <p className="small-script">With the blessings of our elders</p>
           <h1>{site.couple.groom}<em>&</em>{site.couple.bride}</h1>
           <div className="ornament"><span /> ❖ <span /></div>
-          <p className="hero-subtitle">cordially invite you to celebrate their son’s wedding</p>
+          <p className="hero-subtitle">Together with our families,<br /> we cordially invite you to celebrate our wedding</p>
           <p className="hero-date">{site.wedding.displayDate}</p>
           <a className="gold-button" href="#events">Explore the invitation</a>
         </motion.div>
