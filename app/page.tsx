@@ -24,6 +24,7 @@ function Countdown() {
 
 export default function Home() {
   const [opened, setOpened] = useState(false);
+  const [opening, setOpening] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [audio, setAudio] = useState<HTMLAudioElement | null>(null);
@@ -46,6 +47,10 @@ export default function Home() {
       setPlaying(false);
     }
   }
+
+  setTimeout(() => {
+   setOpened(true);
+  }, 2200);
 };
   const toggleMusic = async () => {
     if (!audio) return;
@@ -70,8 +75,25 @@ export default function Home() {
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 1 }}
           >
-            <div className="envelope-monogram">S & A</div>
-            <div className="wax-seal">S ♥ A</div>
+            <motion.div
+  className="envelope-flap"
+  initial={{ rotateX: 0 }}
+  animate={opening ? { rotateX: -180 } : { rotateX: 0 }}
+  transition={{ duration: 1, ease: "easeInOut" }}
+/>
+
+<motion.div
+  className="invitation-card"
+  initial={{ y: 0, opacity: 0 }}
+  animate={opening ? { y: -130, opacity: 1 } : { y: 0, opacity: 0 }}
+  transition={{ duration: 1.2, delay: 0.5 }}
+>
+  <span>S & A</span>
+  <p>Wedding Invitation</p>
+</motion.div>
+
+<div className="envelope-monogram">S & A</div>
+<div className="wax-seal">S ♥ A</div>
           </motion.div>
 
           <p className="opening-caption">
