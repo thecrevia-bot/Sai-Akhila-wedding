@@ -115,7 +115,6 @@ export default function Home() {
           <div className="ornament"><span /> ❖ <span /></div>
           <p className="hero-subtitle">Together with our families,<br /> we cordially invite you to celebrate our wedding</p>
           <p className="hero-date">{site.wedding.displayDate}</p>
-          <a className="gold-button" href="#events">Explore the invitation</a>
         </motion.div>
         <div className="hero-bottom">॥ शुभमस्तु ॥</div>
       </section>
