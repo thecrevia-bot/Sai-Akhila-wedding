@@ -259,7 +259,7 @@ export default function Home() {
   }}
 >
   <motion.span
-    style={{ display: "inline-block" }}
+    className="hero-name hero-groom"
     variants={{
       hidden: { opacity: 0, y: 35 },
       visible: {
@@ -273,7 +273,7 @@ export default function Home() {
   </motion.span>
 
   <motion.em
-    style={{ display: "inline-block", margin: "0 12px" }}
+    className="hero-ampersand"
     variants={{
       hidden: { opacity: 0, scale: 0.3 },
       visible: {
@@ -287,7 +287,7 @@ export default function Home() {
   </motion.em>
 
   <motion.span
-    style={{ display: "inline-block" }}
+    className="hero-name hero-bride"
     variants={{
       hidden: { opacity: 0, y: 35 },
       visible: {
