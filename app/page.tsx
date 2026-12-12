@@ -241,7 +241,7 @@ export default function Home() {
       <section className="hero" id="home">
         <div className="hero-overlay" />
         <motion.div className="hero-content" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
-          <div className="eyebrow"><Flower2 size={15}/> A UNION OF TWO FAMILIES <Flower2 size={15}/></div>
+          <div className="eyebrow"><Flower2 size={15}/> శ్రీరస్తు | శుభమస్తు <Flower2 size={15}/></div>
           <p className="small-script">With the blessings of our elders</p>
           
 
@@ -304,7 +304,7 @@ export default function Home() {
           <p className="hero-subtitle">Together with our families,<br /> we cordially invite you to celebrate our wedding</p>
           <p className="hero-date">{site.wedding.displayDate}</p>
         </motion.div>
-        <div className="hero-bottom">॥ శ్రీరస్తు | శుభమస్తు ॥</div>
+        <div className="hero-bottom">॥ A UNION OF TWO FAMILIES ॥</div>
       </section>
 
       <motion.section
