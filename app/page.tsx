@@ -75,81 +75,153 @@ export default function Home() {
         <motion.div
           className="opening-screen"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
+          animate={{ opacity: opening ? 0 : 1 }}
+          transition={{ duration: 0.7, delay: opening ? 1.8 : 0 }}
         >
-          <motion.div
-            className="envelope"
-            initial={{ scale: 0.9, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ duration: 1 }}
-          >
+          {/* Celebration confetti */}
+          <div className="celebration-confetti">
+            {Array.from({ length: 36 }, (_, i) => (
+              <motion.span
+                key={i}
+                className={`confetti-piece confetti-${i % 4}`}
+                initial={{ opacity: 0, x: 0, y: 0, rotate: 0, scale: 0 }}
+                animate={opening ? {
+                  opacity: [0, 1, 1, 0],
+                  x: Math.cos(i * 1.7) * (100 + (i % 5) * 35),
+                  y: Math.sin(i * 1.7) * 100 + 180 + (i % 4) * 35,
+                  rotate: 360 + i * 25,
+                  scale: [0, 1, 1, 0.6]
+                } : {}}
+                transition={{
+                  duration: 1.8,
+                  delay: 0.05 + (i % 8) * 0.025,
+                  ease: "easeOut"
+                }}
+                style={{
+                  left: `${(i * 37) % 100}%`,
+                  top: "42%"
+                }}
+              />
+            ))}
+          </div>
+
+          <div className="opening-content">
+
+            {/* Modern invitation envelope */}
             <motion.div
-  className="envelope-flap"
-  animate={{ rotateX: opening ? -180 : 0 }}
-  transition={{ duration: 1, ease: "easeInOut" }}
-/>
+              className="luxury-envelope"
+              initial={{ opacity: 0, y: 25, scale: 0.94 }}
+              animate={{
+                opacity: 1,
+                y: opening ? -25 : 0,
+                scale: opening ? 1.04 : 1
+              }}
+              transition={{ duration: 0.9 }}
+            >
+              <div className="envelope-back" />
 
-<motion.div
-  className="invitation-card"
-  animate={{
-    y: opening ? -150 : 0,
-    opacity: opening ? 1 : 0
-  }}
-  transition={{
-    duration: 1.2,
-    delay: opening ? 0.5 : 0
-  }}
->
-  <span>S & A</span>
-  <p>Wedding Invitation</p>
-  <small>12 February 2027</small>
-</motion.div> 
+              <motion.div
+                className="envelope-insert"
+                animate={opening ? {
+                  y: -175,
+                  opacity: [1, 1, 0],
+                  scale: [1, 1, 0.98]
+                } : {
+                  y: 0,
+                  opacity: 0,
+                  scale: 1
+                }}
+                transition={{
+                  duration: 1.25,
+                  delay: opening ? 0.65 : 0,
+                  ease: "easeInOut"
+                }}
+              >
+                <span className="insert-monogram">S <em>♥</em> A</span>
+                <span className="insert-date">12 · 02 · 2027</span>
+              </motion.div>
 
-<motion.div
-  className="envelope-monogram"
-  animate={{ opacity: [0.7, 1, 0.7], scale: [1, 1.04, 1] }}
-  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
->
-  S & A
-</motion.div>
-<motion.div
-  className="wax-seal"
-  animate={opening ? {
-    opacity: 0,
-    scale: 0.3,
-    y: 20
-  } : {
-    opacity: 1,
-    scale: 1,
-    y: 0
-  }}
-  transition={{ duration: 0.6 }}
->
-  S ♥ A
-</motion.div>
-          </motion.div>
+              <div className="envelope-pocket" />
 
-          <p className="opening-caption">
-            Together with our families
-          </p>
+              <motion.div
+                className="envelope-flap"
+                animate={{ rotateX: opening ? -170 : 0 }}
+                transition={{
+                  duration: 0.9,
+                  delay: opening ? 0.45 : 0,
+                  ease: "easeInOut"
+                }}
+              />
 
-          <motion.h2
-  className="opening-title"
-  initial={{ opacity: 0, y: 15 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 1, delay: 0.5 }}
->
-  Wedding Invitation
-</motion.h2>
+              {/* Champagne-gold ribbon */}
+              <motion.div
+                className="ribbon ribbon-vertical"
+                animate={opening ? {
+                  opacity: 0,
+                  scaleY: 0.2,
+                  y: 35
+                } : {}}
+                transition={{ duration: 0.55, ease: "easeIn" }}
+              />
 
-          <motion.button
-            className="open-invitation"
-            onClick={openInvitation}
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            Tap to Open the Invitation
-          </motion.button>
+              <motion.div
+                className="ribbon ribbon-horizontal"
+                animate={opening ? {
+                  opacity: 0,
+                  scaleX: 0.2
+                } : {}}
+                transition={{ duration: 0.55, ease: "easeIn" }}
+              />
+
+              {/* Wax seal */}
+              <motion.div
+                className="luxury-wax-seal"
+                animate={opening ? {
+                  opacity: 0,
+                  scale: 0.2,
+                  rotate: 45,
+                  y: 15
+                } : {
+                  opacity: 1,
+                  scale: 1,
+                  rotate: 0,
+                  y: 0
+                }}
+                transition={{ duration: 0.55 }}
+              >
+                S <span>♥</span> A
+              </motion.div>
+            </motion.div>
+
+            {/* Minimal invitation typography */}
+            <motion.div
+              className="opening-details"
+              animate={opening ? { opacity: 0, y: -10 } : { opacity: 1, y: 0 }}
+              transition={{ duration: 0.45 }}
+            >
+              <p className="opening-caption">
+                With the blessings of our families
+              </p>
+
+              <p className="opening-date">
+                12 FEBRUARY 2027
+              </p>
+
+              <motion.button
+                className="open-invitation"
+                onClick={openInvitation}
+                disabled={opening}
+                whileHover={{ scale: 1.035 }}
+                whileTap={{ scale: 0.97 }}
+              >
+                {opening ? "Opening your invitation..." : "OPEN INVITATION"}
+              </motion.button>
+
+              <p className="opening-footer">
+                A celebration of love
+              </p>
+            </motion.div>
+          </div>
         </motion.div>
       )}
 
