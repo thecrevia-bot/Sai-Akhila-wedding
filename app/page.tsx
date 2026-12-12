@@ -99,7 +99,21 @@ export default function Home() {
 >
   S & A
 </motion.div>
-<div className="wax-seal">S ♥ A</div>
+<motion.div
+  className="wax-seal"
+  animate={opening ? {
+    opacity: 0,
+    scale: 0.3,
+    y: 20
+  } : {
+    opacity: 1,
+    scale: 1,
+    y: 0
+  }}
+  transition={{ duration: 0.6 }}
+>
+  S ♥ A
+</motion.div>
           </motion.div>
 
           <p className="opening-caption">
