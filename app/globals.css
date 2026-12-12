@@ -195,3 +195,48 @@
     radial-gradient(circle at 15% 15%, rgba(198, 165, 103, 0.12), transparent 30%),
     radial-gradient(circle at 85% 85%, rgba(198, 165, 103, 0.12), transparent 30%);
 }
+
+/* Corrected envelope animation layers */
+
+.envelope {
+  position: relative;
+  isolation: isolate;
+  perspective: 1200px;
+  overflow: visible;
+}
+
+.envelope-flap {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 55%;
+  background: linear-gradient(135deg, #ead8b2, #b89555);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  z-index: 7;
+}
+
+.invitation-card {
+  position: absolute;
+  top: 15px;
+  left: 11%;
+  width: 78%;
+  height: 175px;
+  background: #fffdf7;
+  border: 1px solid #c5a66a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+  box-shadow: 0 5px 18px #0002;
+}
+
+.envelope-monogram {
+  z-index: 3;
+}
+
+.wax-seal {
+  z-index: 8;
+} 
