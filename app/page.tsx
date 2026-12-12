@@ -221,7 +221,14 @@ export default function Home() {
         </div>
       </motion.section>
 
-      <section className="rsvp section" id="rsvp">
+      <motion.section
+  className="rsvp section"
+  id="rsvp"
+  initial={{ opacity: 0, y: 40, scale: 0.98 }}
+  whileInView={{ opacity: 1, y: 0, scale: 1 }}
+  viewport={{ once: true, amount: 0.2 }}
+  transition={{ duration: 1.2 }}
+>
         <Heart size={26}/>
         <p className="kicker light">YOUR PRESENCE IS OUR PRESENT</p>
         <h2>We can't wait to celebrate with you</h2>
@@ -231,7 +238,7 @@ export default function Home() {
         ) : (
           <p className="rsvp-pending">RSVP contact details will be shared soon.</p>
         )}
-      </section>
+      </motion.section>
 
       <footer>
         <div className="footer-monogram">S <span>&</span> A</div>
