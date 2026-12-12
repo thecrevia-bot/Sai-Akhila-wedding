@@ -304,7 +304,7 @@ export default function Home() {
           <p className="hero-subtitle">Together with our families,<br /> we cordially invite you to celebrate our wedding</p>
           <p className="hero-date">{site.wedding.displayDate}</p>
         </motion.div>
-        <div className="hero-bottom">॥ शुभमस्तु ॥</div>
+        <div className="hero-bottom">॥ శ్రీరస్తు | శుభమస్తు ॥</div>
       </section>
 
       <motion.section
