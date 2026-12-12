@@ -35,34 +35,37 @@ export default function Home() {
     setAudio(player);
     return () => { player.pause(); };
   }, []);
+ 
+  const openInvitation = async () => {
+    setOpening(true);
 
- const openInvitation = async () => {
-  setOpening(true);
-
-  if (audio) {
-    try {
-      await audio.play();
-      setPlaying(true);
-    } catch {
-      setPlaying(false);
+    if (audio) {
+      try {
+        await audio.play();
+        setPlaying(true);
+      } catch {
+        setPlaying(false);
+      }
     }
-  }
 
-  setTimeout(() => {
-    setOpened(true);
-  }, 2200);
-};
+    setTimeout(() => {
+      setOpened(true);
+    }, 2200);
+  };
 
-  setTimeout(() => {
-   setOpened(true);
-  }, 2200);
-};
   const toggleMusic = async () => {
     if (!audio) return;
-    if (playing) { audio.pause(); setPlaying(false); }
-    else {
-      try { await audio.play(); setPlaying(true); }
-      catch { alert("Add your music file to public/music.mp3 and update data/site.json."); }
+
+    if (playing) {
+      audio.pause();
+      setPlaying(false);
+    } else {
+      try {
+        await audio.play();
+        setPlaying(true);
+      } catch {
+        alert("Add your music file to public/music.mp3 and update data/site.json.");
+      }
     }
   };
 
