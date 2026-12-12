@@ -37,7 +37,7 @@ export default function Home() {
   }, []);
 
  const openInvitation = async () => {
-  setOpened(true);
+  setOpening(true);
 
   if (audio) {
     try {
@@ -47,6 +47,11 @@ export default function Home() {
       setPlaying(false);
     }
   }
+
+  setTimeout(() => {
+    setOpened(true);
+  }, 2200);
+};
 
   setTimeout(() => {
    setOpened(true);
