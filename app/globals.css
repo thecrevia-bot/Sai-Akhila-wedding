@@ -170,3 +170,28 @@
   letter-spacing: 2px;
   box-shadow: 0 5px 18px #80683d55;
 }
+
+/* Envelope depth and opening polish */
+
+.envelope {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.envelope-flap {
+  transform-origin: top center;
+  backface-visibility: hidden;
+  box-shadow: 0 4px 10px rgba(80, 55, 25, 0.12);
+}
+
+.invitation-card {
+  border-radius: 3px;
+  outline: 1px solid rgba(185, 154, 91, 0.25);
+  outline-offset: -7px;
+}
+
+.opening-screen {
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(198, 165, 103, 0.12), transparent 30%),
+    radial-gradient(circle at 85% 85%, rgba(198, 165, 103, 0.12), transparent 30%);
+}
