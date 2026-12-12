@@ -163,20 +163,62 @@ export default function Home() {
         <motion.div className="hero-content" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
           <div className="eyebrow"><Flower2 size={15}/> A UNION OF TWO FAMILIES <Flower2 size={15}/></div>
           <p className="small-script">With the blessings of our elders</p>
-          <motion.h1
-  initial={{ opacity: 0, y: 30, letterSpacing: "2px" }}
-  animate={{ opacity: 1, y: 0, letterSpacing: "normal" }}
-  transition={{ duration: 1.5, delay: 0.4 }}
+          
+
+<motion.h1
+  initial="hidden"
+  animate="visible"
+  variants={{
+    hidden: {},
+    visible: {
+      transition: {
+        staggerChildren: 0.35,
+        delayChildren: 0.5
+      }
+    }
+  }}
 >
-  {site.couple.groom}
+  <motion.span
+    style={{ display: "inline-block" }}
+    variants={{
+      hidden: { opacity: 0, y: 35 },
+      visible: {
+        opacity: 1,
+        y: 0,
+        transition: { duration: 1, ease: "easeOut" }
+      }
+    }}
+  >
+    {site.couple.groom}
+  </motion.span>
+
   <motion.em
-    initial={{ opacity: 0, scale: 0.5 }}
-    animate={{ opacity: 1, scale: 1 }}
-    transition={{ duration: 1, delay: 1 }}
+    style={{ display: "inline-block", margin: "0 12px" }}
+    variants={{
+      hidden: { opacity: 0, scale: 0.3 },
+      visible: {
+        opacity: 1,
+        scale: 1,
+        transition: { duration: 0.8 }
+      }
+    }}
   >
     &
   </motion.em>
-  {site.couple.bride}
+
+  <motion.span
+    style={{ display: "inline-block" }}
+    variants={{
+      hidden: { opacity: 0, y: 35 },
+      visible: {
+        opacity: 1,
+        y: 0,
+        transition: { duration: 1, ease: "easeOut" }
+      }
+    }}
+  >
+    {site.couple.bride}
+  </motion.span>
 </motion.h1>
           <div className="ornament"><span /> ❖ <span /></div>
           <p className="hero-subtitle">Together with our families,<br /> we cordially invite you to celebrate our wedding</p>
