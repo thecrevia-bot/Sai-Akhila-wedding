@@ -133,7 +133,21 @@ export default function Home() {
         <motion.div className="hero-content" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
           <div className="eyebrow"><Flower2 size={15}/> A UNION OF TWO FAMILIES <Flower2 size={15}/></div>
           <p className="small-script">With the blessings of our elders</p>
-          <h1>{site.couple.groom}<em>&</em>{site.couple.bride}</h1>
+          <motion.h1
+  initial={{ opacity: 0, y: 30, letterSpacing: "2px" }}
+  animate={{ opacity: 1, y: 0, letterSpacing: "normal" }}
+  transition={{ duration: 1.5, delay: 0.4 }}
+>
+  {site.couple.groom}
+  <motion.em
+    initial={{ opacity: 0, scale: 0.5 }}
+    animate={{ opacity: 1, scale: 1 }}
+    transition={{ duration: 1, delay: 1 }}
+  >
+    &
+  </motion.em>
+  {site.couple.bride}
+</motion.h1>
           <div className="ornament"><span /> ❖ <span /></div>
           <p className="hero-subtitle">Together with our families,<br /> we cordially invite you to celebrate our wedding</p>
           <p className="hero-date">{site.wedding.displayDate}</p>
@@ -185,7 +199,13 @@ export default function Home() {
         <div className="ornament dark"><span /> ❖ <span /></div>
         <div className="event-grid">
           {site.events.map((event) => (
-            <article className="event-card" key={event.number}>
+            <motion.article
+  className="event-card"
+  key={event.number}
+  whileHover={{ y: -10, scale: 1.02 }}
+  whileTap={{ scale: 0.98 }}
+  transition={{ duration: 0.3 }}
+>
               <div className="event-top"><span>{event.number}</span><Flower2 /></div>
               <p className="kicker">{event.eyebrow}</p>
               <h3>{event.title}</h3>
@@ -193,7 +213,7 @@ export default function Home() {
               <p className="event-time"><Clock size={17}/>{event.time}</p>
               <p className="event-venue"><MapPin size={17}/>{event.venue}</p>
               <a className="outline-button" href={event.mapsUrl} target="_blank" rel="noreferrer">View location</a>
-            </article>
+            </motion.article>
           ))}
         </div>
       </motion.section>
