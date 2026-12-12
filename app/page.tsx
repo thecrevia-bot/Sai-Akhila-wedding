@@ -77,20 +77,25 @@ export default function Home() {
           >
             <motion.div
   className="envelope-flap"
-  initial={{ rotateX: 0 }}
-  animate={opening ? { rotateX: -180 } : { rotateX: 0 }}
+  animate={{ rotateX: opening ? -180 : 0 }}
   transition={{ duration: 1, ease: "easeInOut" }}
 />
 
 <motion.div
   className="invitation-card"
-  initial={{ y: 0, opacity: 0 }}
-  animate={opening ? { y: -130, opacity: 1 } : { y: 0, opacity: 0 }}
-  transition={{ duration: 1.2, delay: 0.5 }}
+  animate={{
+    y: opening ? -150 : 0,
+    opacity: opening ? 1 : 0
+  }}
+  transition={{
+    duration: 1.2,
+    delay: opening ? 0.5 : 0
+  }}
 >
   <span>S & A</span>
   <p>Wedding Invitation</p>
-</motion.div>
+  <small>12 February 2027</small>
+</motion.div> 
 
 <motion.div
   className="envelope-monogram"
