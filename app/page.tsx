@@ -198,7 +198,14 @@ export default function Home() {
         </div>
       </motion.section>
 
-      <section className="venue section" id="venue">
+      <motion.section
+  className="venue section"
+  id="venue"
+  initial={{ opacity: 0, y: 50 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true, amount: 0.2 }}
+  transition={{ duration: 1 }}
+>
         <p className="kicker">JOIN US</p>
         <h2>Find your way to us</h2>
         <div className="venue-grid">
@@ -212,7 +219,7 @@ export default function Home() {
             </div>
           ))}
         </div>
-      </section>
+      </motion.section>
 
       <section className="rsvp section" id="rsvp">
         <Heart size={26}/>
