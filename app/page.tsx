@@ -50,7 +50,7 @@ export default function Home() {
 
     setTimeout(() => {
       setOpened(true);
-    }, 2200);
+    }, 2600);
   };
 
   const toggleMusic = async () => {
