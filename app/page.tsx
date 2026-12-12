@@ -92,7 +92,13 @@ export default function Home() {
   <p>Wedding Invitation</p>
 </motion.div>
 
-<div className="envelope-monogram">S & A</div>
+<motion.div
+  className="envelope-monogram"
+  animate={{ opacity: [0.7, 1, 0.7], scale: [1, 1.04, 1] }}
+  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+>
+  S & A
+</motion.div>
 <div className="wax-seal">S ♥ A</div>
           </motion.div>
 
@@ -100,9 +106,14 @@ export default function Home() {
             Together with our families
           </p>
 
-          <h2 className="opening-title">
-            Wedding Invitation
-          </h2>
+          <motion.h2
+  className="opening-title"
+  initial={{ opacity: 0, y: 15 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 1, delay: 0.5 }}
+>
+  Wedding Invitation
+</motion.h2>
 
           <motion.button
             className="open-invitation"
