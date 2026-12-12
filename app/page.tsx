@@ -141,7 +141,14 @@ export default function Home() {
         <div className="hero-bottom">॥ शुभमस्तु ॥</div>
       </section>
 
-      <section className="intro section" id="story">
+      <motion.section
+  className="intro section"
+  id="story"
+  initial={{ opacity: 0, y: 50 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true, amount: 0.2 }}
+  transition={{ duration: 1 }}
+>
         <p className="kicker">THE BEGINNING OF FOREVER</p>
         <h2>Two hearts, one beautiful journey</h2>
         <div className="ornament dark"><span /> ❖ <span /></div>
@@ -151,15 +158,28 @@ export default function Home() {
           <div className="ampersand">✧</div>
           <div><span className="family-label">BRIDE’S FAMILY</span><h3>{site.couple.bride}</h3><p>{site.families.bride}</p></div>
         </div>
-      </section>
+      </motion.section>
 
-      <section className="count-section">
+      <motion.section
+  className="count-section"
+  initial={{ opacity: 0, y: 40 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true, amount: 0.3 }}
+  transition={{ duration: 1 }}
+>
         <p className="kicker light">THE COUNTDOWN BEGINS</p>
         <h2>Until we say “I do”</h2>
         <Countdown />
-      </section>
+      </motion.section>
 
-      <section className="events section" id="events">
+      <motion.section
+  className="events section"
+  id="events"
+  initial={{ opacity: 0, y: 50 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true, amount: 0.15 }}
+  transition={{ duration: 1 }}
+>
         <p className="kicker">SAVE THE DATE</p>
         <h2>Our celebrations</h2>
         <div className="ornament dark"><span /> ❖ <span /></div>
@@ -176,7 +196,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-      </section>
+      </motion.section>
 
       <section className="venue section" id="venue">
         <p className="kicker">JOIN US</p>
