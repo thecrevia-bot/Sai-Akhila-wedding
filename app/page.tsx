@@ -175,7 +175,7 @@ export default function Home() {
 
 <motion.h1
   initial="hidden"
-  animate="visible"
+  animate={opened ? "visible" : "hidden"}
   variants={{
     hidden: {},
     visible: {
