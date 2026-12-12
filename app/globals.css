@@ -238,5 +238,10 @@
 }
 
 .wax-seal {
+  position: absolute;
+  left: 50%;
+  bottom: -23px;
+  transform: translateX(-50%);
+  margin: 0;
   z-index: 8;
 }
