@@ -230,7 +230,7 @@ export default function Home() {
         <a href="#home" className="brand">S <span>&</span> A</a>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu"><Menu /></button>
         <div className={`navlinks ${menuOpen ? "show" : ""}`}>
-          <a href="#story" onClick={() => setMenuOpen(false)}>Our Story</a>
+          <a href="#story" onClick={() => setMenuOpen(false)}>Families</a>
           <a href="#events" onClick={() => setMenuOpen(false)}>Celebrations</a>
           <a href="#venue" onClick={() => setMenuOpen(false)}>Venue</a>
           <a href="#rsvp" onClick={() => setMenuOpen(false)}>RSVP</a>
@@ -239,92 +239,82 @@ export default function Home() {
       </nav>
 
       <section className="hero" id="home">
-        <div className="hero-overlay" />
-        <motion.div className="hero-content" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
-          <div className="eyebrow"><Flower2 size={15}/> శ్రీరస్తు | శుభమస్తు <Flower2 size={15}/></div>
-          <p className="small-script">With the blessings of our elders</p>
-          
+  <div className="hero-overlay" />
 
-<motion.h1
-  initial="hidden"
-  animate={opened ? "visible" : "hidden"}
-  variants={{
-    hidden: {},
-    visible: {
-      transition: {
-        staggerChildren: 0.35,
-        delayChildren: 0.5
-      }
-    }
-  }}
->
-  <motion.span
-    className="hero-name hero-groom"
-    variants={{
-      hidden: { opacity: 0, y: 35 },
-      visible: {
-        opacity: 1,
-        y: 0,
-        transition: { duration: 1, ease: "easeOut" }
-      }
-    }}
+  <motion.div
+    className="hero-content"
+    initial={{ opacity: 0, y: 25 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 1.2, delay: 0.3 }}
   >
-    {site.couple.groom}
-  </motion.span>
+    <div className="eyebrow">
+      <Flower2 size={15} />
+      శ్రీరస్తు | శుభమస్తు
+      <Flower2 size={15} />
+    </div>
 
-  <motion.em
-    className="hero-ampersand"
-    variants={{
-      hidden: { opacity: 0, scale: 0.3 },
-      visible: {
-        opacity: 1,
-        scale: 1,
-        transition: { duration: 0.8 }
-      }
-    }}
-  >
-    &
-  </motion.em>
+    <motion.h1>
+      <motion.span className="hero-name hero-groom">
+        {site.couple.groom}
+      </motion.span>
 
-  <motion.span
-    className="hero-name hero-bride"
-    variants={{
-      hidden: { opacity: 0, y: 35 },
-      visible: {
-        opacity: 1,
-        y: 0,
-        transition: { duration: 1, ease: "easeOut" }
-      }
-    }}
-  >
-    {site.couple.bride}
-  </motion.span>
-</motion.h1>
-          <div className="ornament"><span /> ❖ <span /></div>
-          <p className="hero-subtitle">Together with our families,<br /> we cordially invite you to celebrate our wedding</p>
-          <p className="hero-date">{site.wedding.displayDate}</p>
-        </motion.div>
-        <div className="hero-bottom">॥ A UNION OF TWO FAMILIES ॥</div>
-      </section>
+      <motion.em className="hero-ampersand">&</motion.em>
+
+      <motion.span className="hero-name hero-bride">
+        {site.couple.bride}
+      </motion.span>
+    </motion.h1>
+
+    <div className="ornament">
+      <span /> ❖ <span />
+    </div>
+
+    <p className="hero-subtitle">
+      With the blessings of our elders,
+      <br />
+      we invite you to celebrate our wedding.
+    </p>
+
+    <p className="hero-date">{site.wedding.displayDate}</p>
+  </motion.div>
+
+  <div className="hero-bottom">
+    ॥ A UNION OF TWO FAMILIES ॥
+  </div>
+</section>
 
       <motion.section
   className="intro section"
   id="story"
-  initial={{ opacity: 0, y: 50 }}
+  initial={{ opacity: 0, y: 30 }}
   whileInView={{ opacity: 1, y: 0 }}
-  viewport={{ once: true, amount: 0.2 }}
-  transition={{ duration: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
 >
-        <p className="kicker">THE BEGINNING OF FOREVER</p>
-        <h2>Two hearts, one beautiful journey</h2>
-        <div className="ornament dark"><span /> ❖ <span /></div>
-        <p className="host-invitation">{site.invitation.hostLine}</p><p className="intro-copy">{site.couple.message}</p>
-        <div className="family-grid">
-          <div><span className="family-label">GROOM’S FAMILY</span><h3>{site.couple.groom}</h3><p>{site.families.groom}</p></div>
-          <div className="ampersand">✧</div>
-          <div><span className="family-label">BRIDE’S FAMILY</span><h3>{site.couple.bride}</h3><p>{site.families.bride}</p></div>
-        </div>
-      </motion.section>
+  <p className="kicker">A COMING TOGETHER OF TWO FAMILIES</p>
+
+  <h2>Two Families, One Celebration</h2>
+
+  <div className="ornament dark">
+    <span /> ❖ <span />
+  </div>
+
+  <div className="family-grid">
+    <div>
+      <span className="family-label">GROOM’S FAMILY</span>
+      <h3>{site.couple.groom}</h3>
+      <p>{site.families.groom}</p>
+    </div>
+
+    <div className="ampersand">✧</div>
+
+    <div>
+      <span className="family-label">BRIDE’S FAMILY</span>
+      <h3>{site.couple.bride}</h3>
+      <p>{site.families.bride}</p>
+    </div>
+  </div>
+</motion.section>
 
       <motion.section
   className="count-section"
@@ -334,7 +324,7 @@ export default function Home() {
   transition={{ duration: 1 }}
 >
         <p className="kicker light">THE COUNTDOWN BEGINS</p>
-        <h2>Until we say “I do”</h2>
+        <h2>Counting Down to Forever</h2>
         <Countdown />
       </motion.section>
 
@@ -346,8 +336,8 @@ export default function Home() {
   viewport={{ once: true, amount: 0.15 }}
   transition={{ duration: 1 }}
 >
-        <p className="kicker">SAVE THE DATE</p>
-        <h2>Our celebrations</h2>
+        <p className="kicker">THE WEDDING FESTIVITIES</p>
+        <h2>Two Special Occasions</h2>
         <div className="ornament dark"><span /> ❖ <span /></div>
         <div className="event-grid">
           {site.events.map((event) => (
@@ -378,8 +368,8 @@ export default function Home() {
   viewport={{ once: true, amount: 0.2 }}
   transition={{ duration: 1 }}
 >
-        <p className="kicker">JOIN US</p>
-        <h2>Find your way to us</h2>
+        <p className="kicker">CELEBRATE WITH US</p>
+        <h2>Our Celebration Venues</h2>
         <div className="venue-grid">
           {site.events.map((event) => (
             <div className="venue-panel" key={event.number}>
@@ -402,9 +392,9 @@ export default function Home() {
   transition={{ duration: 1.2 }}
 >
         <Heart size={26}/>
-        <p className="kicker light">YOUR PRESENCE IS OUR PRESENT</p>
-        <h2>We can't wait to celebrate with you</h2>
-        <p>Please let our family know if you will be joining us.</p>
+        <p className="kicker light">YOUR PRESENCE IS OUR GREATEST BLESSING</p>
+        <h2>We Look Forward to Celebrating With You</h2>
+        <p>We would be delighted to have you join us on our special day.</p>
         {site.rsvp.whatsappNumber && !site.rsvp.whatsappNumber.includes("X") ? (
           <a className="gold-button" href={`https://wa.me/${site.rsvp.whatsappNumber}?text=${encodeURIComponent(site.rsvp.message)}`} target="_blank" rel="noreferrer">Confirm on WhatsApp</a>
         ) : (
@@ -414,7 +404,7 @@ export default function Home() {
 
       <footer>
         <div className="footer-monogram">S <span>&</span> A</div>
-        <p>Made with love · {site.couple.groom} & {site.couple.bride}</p>
+        <p>With love and blessings · {site.couple.groom} & {site.couple.bride}</p>
         <small>{site.wedding.displayDate}</small>
       </footer>
     </main>
