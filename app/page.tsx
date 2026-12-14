@@ -256,7 +256,7 @@ export default function Home() {
 <p className="small-script">With the blessings of our elders</p>
 
 <p className="host-invitation">
-  Gogu Durga & Shankar Yadav
+  <strong>Gogu Durga & Shankar Yadav</strong>
   <br />
   request the pleasure of your presence at the wedding of their youngest son
 </p>
