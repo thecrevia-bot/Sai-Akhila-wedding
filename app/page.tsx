@@ -401,7 +401,17 @@ export default function Home() {
               <p className="event-date"><CalendarDays size={17}/>{event.date}</p>
               <p className="event-time"><Clock size={17}/>{event.time}</p>
               <p className="event-venue"><MapPin size={17}/>{event.venue}</p>
-              <a className="outline-button" href="venue">View location</a>
+              <button
+  type="button"
+  className="outline-button"
+  onClick={() => {
+    document.getElementById("venue")?.scrollIntoView({
+      behavior: "smooth",
+    });
+  }}
+>
+  View location
+</button>
             </motion.article>
           ))}
         </div>
