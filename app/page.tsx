@@ -291,7 +291,7 @@ export default function Home() {
       },
     }}
   >
-    with
+    weds
   </motion.em>
 
   <motion.span
