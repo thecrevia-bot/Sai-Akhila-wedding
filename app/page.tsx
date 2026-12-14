@@ -405,9 +405,12 @@ export default function Home() {
   type="button"
   className="outline-button"
   onClick={() => {
-    document.getElementById("venue")?.scrollIntoView({
-      behavior: "smooth",
-    });
+    document
+      .getElementById(`venue-${event.number}`)
+      ?.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
   }}
 >
   View location
@@ -431,7 +434,11 @@ export default function Home() {
           {site.events.map((event) => (
             <div className="venue-panel" key={event.number}>
               <MapPin size={27}/>
-              <p className="venue-event-label">{event.title}</p>
+              <div
+  className="venue-panel"
+  key={event.number}
+  id={`venue-${event.number}`}
+>
               <h3>{event.venue}</h3>
               <p>{event.address}</p>
               <a className="gold-button" href={event.mapsUrl} target="_blank" rel="noreferrer">Get directions</a>
