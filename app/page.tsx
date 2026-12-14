@@ -247,11 +247,19 @@ export default function Home() {
     animate={{ opacity: 1, y: 0 }}
     transition={{ duration: 1.2, delay: 0.3 }}
   >
-    <div className="eyebrow">
-      <Flower2 size={15} />
-      శ్రీరస్తు | శుభమస్తు
-      <Flower2 size={15} />
-    </div>
+<div className="eyebrow">
+  <Flower2 size={15} />
+  శ్రీరస్తు | శుభమస్తు
+  <Flower2 size={15} />
+</div>
+
+<p className="small-script">With the blessings of our elders</p>
+
+<p className="host-invitation">
+  Gogu Durga & Shankar Yadav
+  <br />
+  request the pleasure of your presence at the wedding of their youngest son
+</p>
 
     <motion.h1
   initial="hidden"
@@ -311,11 +319,11 @@ export default function Home() {
       <span /> ❖ <span />
     </div>
 
-    <p className="hero-subtitle">
-      With the blessings of our elders,
-      <br />
-      we invite you to celebrate our wedding.
-    </p>
+<p className="hero-subtitle">
+  Together with our families,
+  <br />
+  we joyfully celebrate this special occasion.
+</p>
 
     <p className="hero-date">{site.wedding.displayDate}</p>
   </motion.div>
