@@ -8,7 +8,7 @@
 .host-invitation {
   max-width: 700px;
   margin: 22px auto 0;
-  color: #806744;
+  color: #C6A56B;
   font-family: 'Cormorant Garamond', serif;
   font-size: 21px;
   line-height: 1.5;
@@ -23,7 +23,8 @@
 }
 .host-invitation strong {
   font-weight: 600;
-  color: #70552f;
+  color: #C6A56B;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
 }
 
 /* Wedding Invitation Opening Screen */
