@@ -632,3 +632,65 @@
     line-height: 0.9;
   }
 }
+/* Responsive wedding hero refinements */
+
+.hero {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(18, 24, 18, 0.35) 0%,
+      rgba(18, 24, 18, 0.45) 50%,
+      rgba(18, 24, 18, 0.65) 100%
+    ),
+    url('/wedding-hero-desktop.png') center center / cover no-repeat;
+}
+
+.hero:after {
+  border: none;
+}
+
+.hero h1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero h1 em {
+  margin: 0;
+}
+
+.hero-name,
+.hero-subtitle,
+.hero-date {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+.hero .eyebrow {
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+/* Mobile and portrait tablet layout */
+
+@media (max-width: 700px), (orientation: portrait) {
+  .hero {
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(18, 24, 18, 0.35) 0%,
+        rgba(18, 24, 18, 0.45) 50%,
+        rgba(18, 24, 18, 0.65) 100%
+      ),
+      url('/wedding-hero.png');
+    background-position: center center;
+  }
+
+  .hero:after {
+    border: 1px solid rgba(229, 197, 137, 0.65);
+  }
+
+  .hero .eyebrow {
+    font-size: 16px;
+  }
+}
