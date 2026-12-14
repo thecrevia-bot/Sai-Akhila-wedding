@@ -401,7 +401,7 @@ export default function Home() {
               <p className="event-date"><CalendarDays size={17}/>{event.date}</p>
               <p className="event-time"><Clock size={17}/>{event.time}</p>
               <p className="event-venue"><MapPin size={17}/>{event.venue}</p>
-              <a className="outline-button" href={event.mapsUrl} target="_blank" rel="noreferrer">View location</a>
+              <a className="outline-button" href="venue">View location</a>
             </motion.article>
           ))}
         </div>
