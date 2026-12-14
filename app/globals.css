@@ -642,7 +642,7 @@
       rgba(18, 24, 18, 0.45) 50%,
       rgba(18, 24, 18, 0.65) 100%
     ),
-    url('/wedding-hero-desktop.png') center center / cover no-repeat;
+    url('/wedding-hero-desktop.PNG') center center / cover no-repeat;
 }
 
 .hero:after {
