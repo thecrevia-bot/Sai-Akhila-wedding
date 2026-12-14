@@ -230,7 +230,7 @@ export default function Home() {
         <a href="#home" className="brand">S <span>&</span> A</a>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu"><Menu /></button>
         <div className={`navlinks ${menuOpen ? "show" : ""}`}>
-          <a href="#story" onClick={() => setMenuOpen(false)}>Families</a>
+          <a href="#story" onClick={() => setMenuOpen(false)}>Hosts</a>
           <a href="#events" onClick={() => setMenuOpen(false)}>Celebrations</a>
           <a href="#venue" onClick={() => setMenuOpen(false)}>Venue</a>
           <a href="#rsvp" onClick={() => setMenuOpen(false)}>RSVP</a>
@@ -254,12 +254,6 @@ export default function Home() {
 </div>
 
 <p className="small-script">With the blessings of our elders</p>
-
-<p className="host-invitation">
-  <strong>Gogu Durga & Shankar Yadav</strong>
-  <br />
-  request the pleasure of your presence at the wedding of their youngest son
-</p>
 
     <motion.h1
   initial="hidden"
@@ -319,48 +313,49 @@ export default function Home() {
       <span /> ❖ <span />
     </div>
 
-<p className="hero-subtitle">
-  Together with our families,
-  <br />
-  we joyfully celebrate this special occasion.
-</p>
-
     <p className="hero-date">{site.wedding.displayDate}</p>
   </motion.div>
 
 </section>
 
-      <motion.section
-  className="intro section"
+       <motion.section
+  className="hosts section"
   id="story"
   initial={{ opacity: 0, y: 30 }}
   whileInView={{ opacity: 1, y: 0 }}
   viewport={{ once: true }}
   transition={{ duration: 0.8 }}
 >
-  <p className="kicker">A COMING TOGETHER OF TWO FAMILIES</p>
+  <p className="kicker">A CORDIAL INVITATION</p>
 
-  <h2>Two Families, One Celebration</h2>
+  <h2>Gogu Durga &amp; Shankar Yadav</h2>
 
   <div className="ornament dark">
     <span /> ❖ <span />
   </div>
 
-  <div className="family-grid">
-    <div>
-      <span className="family-label">GROOM’S FAMILY</span>
-      <h3>{site.couple.groom}</h3>
-      <p>{site.families.groom}</p>
-    </div>
+  <p className="hosts-message">
+    With immense joy and the blessings of the Almighty,
+    we cordially invite you to grace the wedding ceremony
+    of our beloved youngest son
+  </p>
 
-    <div className="ampersand">✧</div>
+  <h3 className="hosts-name">{site.couple.groom}</h3>
 
-    <div>
-      <span className="family-label">BRIDE’S FAMILY</span>
-      <h3>{site.couple.bride}</h3>
-      <p>{site.families.bride}</p>
-    </div>
+  <p className="hosts-with">with</p>
+
+  <h3 className="hosts-name">{site.couple.bride}</h3>
+
+  <p className="hosts-family">{site.families.bride}</p>
+
+  <div className="ornament dark">
+    <span /> ❖ <span />
   </div>
+
+  <p className="hosts-message">
+    We seek your gracious presence, blessings and best wishes
+    as they embark on their new journey together.
+  </p>
 </motion.section>
 
       <motion.section
