@@ -760,3 +760,16 @@
     font-size: 28px;
   }
 }
+
+/* Hero text positioning */
+
+.hero-content {
+  position: relative;
+  top: -50px;
+}
+
+@media (max-width: 700px) {
+  .hero-content {
+    top: -80px;
+  }
+}
