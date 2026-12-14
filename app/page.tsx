@@ -428,24 +428,32 @@ export default function Home() {
   viewport={{ once: true, amount: 0.2 }}
   transition={{ duration: 1 }}
 >
-        <p className="kicker">CELEBRATE WITH US</p>
-        <h2>Our Celebration Venues</h2>
-        <div className="venue-grid">
-          {site.events.map((event) => (
-            <div className="venue-panel" key={event.number}>
-              <MapPin size={27}/>
-              <div
-  className="venue-panel"
-  key={event.number}
-  id={`venue-${event.number}`}
->
-              <h3>{event.venue}</h3>
-              <p>{event.address}</p>
-              <a className="gold-button" href={event.mapsUrl} target="_blank" rel="noreferrer">Get directions</a>
-            </div>
-          ))}
-        </div>
-      </motion.section>
+  <p className="kicker">CELEBRATE WITH US</p>
+  <h2>Our Celebration Venues</h2>
+
+  <div className="venue-grid">
+    {site.events.map((event) => (
+      <div
+        className="venue-panel"
+        key={event.number}
+        id={`venue-${event.number}`}
+      >
+        <MapPin size={27} />
+        <p className="venue-event-label">{event.title}</p>
+        <h3>{event.venue}</h3>
+        <p>{event.address}</p>
+        <a
+          className="gold-button"
+          href={event.mapsUrl}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Get directions
+        </a>
+      </div>
+    ))}
+  </div>
+</motion.section>
 
       <motion.section
   className="rsvp section"
