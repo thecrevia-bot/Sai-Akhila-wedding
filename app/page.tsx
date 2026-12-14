@@ -253,17 +253,59 @@ export default function Home() {
       <Flower2 size={15} />
     </div>
 
-    <motion.h1>
-      <motion.span className="hero-name hero-groom">
-        {site.couple.groom}
-      </motion.span>
+    <motion.h1
+  initial="hidden"
+  animate={opened ? "visible" : "hidden"}
+  variants={{
+    hidden: {},
+    visible: {
+      transition: {
+        staggerChildren: 0.35,
+      },
+    },
+  }}
+>
+  <motion.span
+    className="hero-name hero-groom"
+    variants={{
+      hidden: { opacity: 0, y: 35 },
+      visible: {
+        opacity: 1,
+        y: 0,
+        transition: { duration: 0.9, ease: "easeOut" },
+      },
+    }}
+  >
+    {site.couple.groom}
+  </motion.span>
 
-      <motion.em className="hero-ampersand">&</motion.em>
+  <motion.em
+    className="hero-ampersand"
+    variants={{
+      hidden: { opacity: 0 },
+      visible: {
+        opacity: 1,
+        transition: { duration: 0.6 },
+      },
+    }}
+  >
+    &
+  </motion.em>
 
-      <motion.span className="hero-name hero-bride">
-        {site.couple.bride}
-      </motion.span>
-    </motion.h1>
+  <motion.span
+    className="hero-name hero-bride"
+    variants={{
+      hidden: { opacity: 0, y: 35 },
+      visible: {
+        opacity: 1,
+        y: 0,
+        transition: { duration: 0.9, ease: "easeOut" },
+      },
+    }}
+  >
+    {site.couple.bride}
+  </motion.span>
+</motion.h1>
 
     <div className="ornament">
       <span /> ❖ <span />
