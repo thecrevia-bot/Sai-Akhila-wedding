@@ -2,11 +2,11 @@
   "couple": {
     "groom": "Sai Krishna",
     "bride": "Akhila",
-    "message": "With immense joy and the blessings of our elders, we invite you to celebrate the wedding of Sai Krishna and Akhila."
+    "message": "With the blessings of our families, we invite you to share in the joy of our wedding."
   },
   "invitation": {
     "hosts": "Gogu Durga & Shankar Yadav",
-    "hostLine": "Gogu Durga & Shankar Yadav cordially invite you and your family to bless the wedding celebrations of their youngest son"
+    "hostLine": "Gogu Durga & Shankar Yadav request the pleasure of your presence at the wedding of their youngest son, Sai Krishna."
   },
   "families": {
     "groom": "Son of Gogu Durga & Shankar Yadav",
@@ -19,7 +19,7 @@
   "events": [
     {
       "number": "01",
-      "eyebrow": "THE WEDDING CEREMONY",
+      "eyebrow": "THE AUSPICIOUS MUHURTHAM",
       "title": "Wedding Ceremony",
       "date": "12 February 2027",
       "time": "11:06 AM",
@@ -29,7 +29,7 @@
     },
     {
       "number": "02",
-      "eyebrow": "AN EVENING OF CELEBRATION",
+      "eyebrow": "JOIN US FOR THE EVENING",
       "title": "Wedding Reception",
       "date": "14 February 2027",
       "time": "7:00 PM onwards",
@@ -43,6 +43,6 @@
   },
   "rsvp": {
     "whatsappNumber": "919959709192",
-    "message": "Hello! I would like to confirm my presence for Sai Krishna and Akhila's wedding on 12 February 2027 and reception on 14 February 2027."
+    "message": "Hello! I would like to confirm my presence for Sai Krishna and Akhila's wedding celebrations."
   }
-}
+}}
