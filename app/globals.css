@@ -5,8 +5,38 @@
 
 .rsvp-pending{color:#e5d6bd;font-size:13px;margin:22px 0 0}
 
-.host-invitation{max-width:700px;margin:28px auto 0;color:var(--deep);font-family:'Cormorant Garamond',serif;font-size:25px;line-height:1.45}.event-grid,.venue-grid{max-width:1080px;margin:38px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.event-card{width:100%;margin:0}.venue-grid{margin-top:35px}.venue-panel{margin:0}.venue-event-label{font-size:10px!important;letter-spacing:2px;text-transform:uppercase;color:var(--gold)!important;margin:15px 0 0!important}
-@media(max-width:700px){.host-invitation{font-size:21px}.event-grid,.venue-grid{grid-template-columns:1fr;gap:18px}.event-card{max-width:490px;margin:0 auto}.venue-panel{padding:35px 18px}}
+.host-invitation {
+  max-width: 700px;
+  margin: 22px auto 0;
+  color: #806744;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .host-invitation {
+    font-size: 18px;
+    margin-top: 18px;
+  }
+}.host-invitation {
+  max-width: 700px;
+  margin: 22px auto 0;
+  color: #806744;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .host-invitation {
+    font-size: 18px;
+    margin-top: 18px;
+  }
+}
+
 /* Wedding Invitation Opening Screen */
 
 .opening-screen {
