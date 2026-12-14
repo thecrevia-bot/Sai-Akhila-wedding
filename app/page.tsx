@@ -297,7 +297,7 @@ export default function Home() {
       },
     }}
   >
-    &
+    with
   </motion.em>
 
   <motion.span
@@ -328,9 +328,6 @@ export default function Home() {
     <p className="hero-date">{site.wedding.displayDate}</p>
   </motion.div>
 
-  <div className="hero-bottom">
-    ॥ A UNION OF TWO FAMILIES ॥
-  </div>
 </section>
 
       <motion.section
