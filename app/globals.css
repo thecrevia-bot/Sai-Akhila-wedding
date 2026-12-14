@@ -694,3 +694,69 @@
     font-size: 16px;
   }
 }
+
+/* Formal wedding invitation - Hosts section */
+
+.hosts {
+  background: var(--ivory);
+  padding: 90px 24px;
+  text-align: center;
+}
+
+.hosts h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  color: var(--deep);
+  margin: 18px auto;
+}
+
+.hosts-message {
+  max-width: 580px;
+  margin: 25px auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.hosts-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 6vw, 60px);
+  font-weight: 500;
+  color: var(--deep);
+  margin: 12px 0;
+}
+
+.hosts-with {
+  font-family: 'Great Vibes', cursive;
+  font-size: 32px;
+  color: var(--gold);
+  margin: 5px 0;
+}
+
+.hosts-family {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  color: var(--muted);
+  margin: 12px auto 28px;
+}
+
+@media (max-width: 700px) {
+  .hosts {
+    padding: 65px 24px;
+  }
+
+  .hosts-message {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+  .hosts-family {
+    font-size: 18px;
+  }
+
+  .hosts-with {
+    font-size: 28px;
+  }
+}
