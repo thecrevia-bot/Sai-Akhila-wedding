@@ -137,7 +137,7 @@ export default function Home() {
                   ease: "easeInOut"
                 }}
               >
-                <span className="insert-monogram">S <em>♥</em> A</span>
+                <span className="insert-monogram">S <em>&</em> A</span>
                 <span className="insert-date">12 · 02 · 2027</span>
               </motion.div>
 
@@ -189,7 +189,7 @@ export default function Home() {
                 }}
                 transition={{ duration: 0.55 }}
               >
-                S <span>♥</span> A
+                S <span>&</span> A
               </motion.div>
             </motion.div>
 
@@ -218,7 +218,7 @@ export default function Home() {
               </motion.button>
 
               <p className="opening-footer">
-                A celebration of love
+                An Auspicious Beginning
               </p>
             </motion.div>
           </div>
