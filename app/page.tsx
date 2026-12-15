@@ -511,11 +511,34 @@ export default function Home() {
       </motion.section>
 
       <footer>
-        <div className="footer-monogram">S <span>&</span> A</div>
-        <p>With love and blessings · {site.couple.groom} & {site.couple.bride}</p>
-        <small>{site.wedding.displayDate}</small>
-      </footer>
-    </main>
-    </>
-  );
+  <div className="footer-monogram">S <span>&amp;</span> A</div>
+
+  <p>
+    With love and blessings · {site.couple.groom} &amp; {site.couple.bride}
+  </p>
+
+  <small>{site.wedding.displayDate}</small>
+
+  {/* TheCrevia branding */}
+  <div className="creator-credit">
+    <p>
+      Designed &amp; Crafted by <strong>TheCrevia</strong>
+    </p>
+
+    <div className="creator-contact">
+      <a href="mailto:thecrevia@gmail.com">
+        Email Us
+      </a>
+
+      <span className="creator-divider">|</span>
+
+      <a href="tel:+919059809192">
+        Call Us
+      </a>
+    </div>
+  </div>
+</footer>
+</main>
+</>
+);
 }
