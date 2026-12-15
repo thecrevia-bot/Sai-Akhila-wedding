@@ -951,3 +951,56 @@
     font-size: 26px;
   }
 }
+
+/* Minimal TheCrevia footer branding */
+
+.creator-credit {
+  max-width: 280px;
+  margin: 24px auto 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(198, 163, 108, 0.25);
+  text-align: center;
+}
+
+footer .creator-credit p {
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  line-height: 1.5;
+  color: #C5BBA7;
+  margin: 0 0 4px;
+}
+
+.creator-credit strong {
+  font-size: 12px;
+  font-weight: 600;
+  color: #E6C78E;
+}
+
+.creator-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.creator-contact a {
+  display: inline-block;
+  padding: 8px 4px;
+  font-size: 11px;
+  font-weight: 400;
+  color: #D5B47C;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.creator-contact a:hover {
+  color: #FFF4DC;
+  text-decoration: underline;
+}
+
+.creator-divider {
+  font-size: 10px;
+  color: rgba(198, 163, 108, 0.45);
+}
