@@ -226,6 +226,38 @@ export default function Home() {
       )}
 
       <main style={{ display: opened ? "block" : "none" }}>
+       {opened && (
+  <div className="flower-shower" aria-hidden="true">
+    {Array.from({ length: 18 }, (_, i) => (
+      <div
+        key={i}
+        className="falling-flower"
+        style={{
+          left: `${(i * 37) % 98}%`,
+          width: `${9 + (i % 5) * 2}px`,
+          animationDuration: `${10 + (i % 7) * 2}s`,
+          animationDelay: `-${i * 1.8}s`,
+          opacity: 0.45 + (i % 4) * 0.1,
+        }}
+      >
+        <svg viewBox="0 0 30 30" width="100%">
+          {Array.from({ length: 5 }, (_, j) => (
+            <ellipse
+              key={j}
+              cx="15"
+              cy="8"
+              rx="4.5"
+              ry="7"
+              fill={i % 3 === 0 ? "#EBC4BD" : "#FFF4DC"}
+              transform={`rotate(${j * 72} 15 15)`}
+            />
+          ))}
+          <circle cx="15" cy="15" r="3" fill="#C9A05C" />
+        </svg>
+      </div>
+    ))}
+  </div>
+)}
         <nav className="nav">
         <a href="#home" className="brand">S <span>&</span> A</a>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu"><Menu /></button>
