@@ -22,11 +22,15 @@ export const metadata: Metadata = {
     siteName: "Sai Krishna & Akhila",
 
     images: [
-      {
-        url: "/wedding-preview.PNG",
-        alt: "Sai Krishna & Akhila Wedding Invitation - 12 February 2027",
-      },
-    ],
+  {
+    url: "/wedding-preview.jpg",
+    secureUrl: "https://sai-akhila-wedding-5kee.vercel.app/wedding-preview.jpg",
+    width: 1200,
+    height: 630,
+    type: "image/jpeg",
+    alt: "Sai Krishna & Akhila Wedding Invitation - 12 February 2027",
+  },
+],
 
     locale: "en_IN",
     type: "website",
@@ -36,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sai Krishna & Akhila | Wedding Invitation",
     description: "Join us in celebrating our wedding on 12 February 2027.",
-    images: ["/wedding-preview.PNG"],
+    images: ["/wedding-preview.jpg"],
   },
 };
 
