@@ -360,7 +360,11 @@ export default function Home() {
 >
   <p className="kicker">A CORDIAL INVITATION</p>
 
-  <h2>Gogu Durga &amp; Shankar Yadav</h2>
+  <h2 className="hosts-parents">
+  <span>Gogu Durga</span>
+  <em>&amp;</em>
+  <span>Shankar Yadav</span>
+</h2>
 
   <div className="ornament dark">
     <span /> ❖ <span />
@@ -378,7 +382,12 @@ export default function Home() {
 
   <h3 className="hosts-name">{site.couple.bride}</h3>
 
-  <p className="hosts-family">{site.families.bride}</p>
+  <div className="hosts-family">
+  <span className="daughter-label">Daughter of</span>
+  <h4 className="bride-parents">
+    Saadam Laxmi <em>&amp;</em> Ramu Yadav
+  </h4>
+</div>
 
   <div className="ornament dark">
     <span /> ❖ <span />
