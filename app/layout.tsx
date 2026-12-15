@@ -2,15 +2,50 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Sai Krishna & Akhila | Wedding Celebration",
-  description: "With the blessings of our families, we invite you to celebrate with us.",
+  metadataBase: new URL(
+    "https://sai-akhila-wedding-5kee.vercel.app"
+  ),
+
+  title: "Sai Krishna & Akhila | Wedding Invitation",
+
+  description:
+    "With the blessings of our elders, we cordially invite you to celebrate our wedding on 12 February 2027.",
+
   openGraph: {
-    title: "Sai Krishna & Akhila",
-    description: "A celebration of love, family and forever.",
-    type: "website"
-  }
+    title: "Sai Krishna & Akhila | Wedding Invitation",
+
+    description:
+      "Join us as we begin our journey together. 12 February 2027 | Meghana Convention, Keesara.",
+
+    url: "https://sai-akhila-wedding-5kee.vercel.app/",
+
+    siteName: "Sai Krishna & Akhila",
+
+    images: [
+      {
+        url: "/wedding-preview.PNG",
+        alt: "Sai Krishna & Akhila Wedding Invitation - 12 February 2027",
+      },
+    ],
+
+    locale: "en_IN",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Sai Krishna & Akhila | Wedding Invitation",
+    description: "Join us in celebrating our wedding on 12 February 2027.",
+    images: ["/wedding-preview.PNG"],
+  },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
 }
