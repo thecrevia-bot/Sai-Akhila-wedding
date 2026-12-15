@@ -839,3 +839,115 @@
     display: none;
   }
 }
+
+/* Premium Hosts section styling */
+
+.hosts {
+  position: relative;
+  background: #FBF7ED;
+  padding: 85px 35px;
+}
+
+.hosts::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid rgba(179, 146, 88, 0.45);
+  pointer-events: none;
+}
+
+.hosts h2.hosts-parents {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #29392E;
+}
+
+.hosts-parents em {
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  font-weight: 400;
+  color: #B39258;
+}
+
+.hosts-name {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(58px, 7vw, 88px);
+  font-weight: 400;
+  line-height: 1.3;
+  color: #29392E;
+  margin: 15px 0;
+}
+
+.hosts-with {
+  font-size: 30px;
+  color: #B39258;
+  margin: 0;
+}
+
+.hosts-message {
+  color: #786A58;
+  max-width: 600px;
+  margin: 22px auto;
+  line-height: 1.6;
+}
+
+.hosts-family {
+  margin: 15px auto 25px;
+}
+
+.daughter-label {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  color: #786A58;
+}
+
+.bride-parents {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 500;
+  color: #29392E;
+  margin: 8px 0;
+}
+
+.bride-parents em {
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+  color: #B39258;
+}
+
+@media (max-width: 700px) {
+  .hosts {
+    padding: 60px 28px;
+  }
+
+  .hosts::before {
+    inset: 10px;
+  }
+
+  .hosts h2.hosts-parents {
+    font-size: 34px;
+  }
+
+  .hosts-parents em {
+    font-size: 30px;
+  }
+
+  .hosts-name {
+    font-size: 60px;
+  }
+
+  .hosts-message {
+    font-size: 20px;
+    margin: 20px auto;
+  }
+
+  .bride-parents {
+    font-size: 26px;
+  }
+}
